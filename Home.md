@@ -1,1 +1,10 @@
-Welcome to the DataLake wiki!
+# Welcome to the DataLake wiki!
+
+* 📁 DataLake
+    * 📄 main.py
+    * 📁 database
+        * 📄 database.py
+        * 📁 insertion
+            * 📄 gen.py
+        * 📁 creation
+            * ...
