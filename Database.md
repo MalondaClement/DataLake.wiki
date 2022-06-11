@@ -1,5 +1,3 @@
-# Databse Module
-
 ```python
 database.connect_to_database() -> mysql.connector.connection.MySQLConnection
 ```
@@ -16,7 +14,7 @@ database.init_database(cursor: mysql.connector.cursor.MySQLCursor)
 Function used to initialize all the tables in the database
 * Parameters:
     * `cursor` (`mysql.connector.cursor.MySQLCursor`): SQL cursor used to send queries to the DB
-*Returns:
+* Returns:
     * `None`
 
 ---
@@ -40,6 +38,7 @@ Function used to list some elements in the database
     * `cursor` (`mysql.connector.cursor.MySQLCursor`): SQL cursor used to send queries to the DB
 * Returns:
     * `None`
+
 ---
 
 ```python
@@ -51,6 +50,7 @@ Function used to insert data the DB
     * `cursor` (`mysql.connector.cursor.MySQLCursor`): SQL cursor used to send queries to the DB
 * Returns:
     * `None`
+
 ---
 
 ```python
