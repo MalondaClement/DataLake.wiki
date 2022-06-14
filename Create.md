@@ -31,10 +31,11 @@ create.create_segmentation_dataset(cursor: mysql.connector.cursor.MySQLCursor, d
 create.__execute_query_for_label_selection(cursor: mysql.connector.cursor.MySQLCursor, className: str):
 ```
 **Private Function**
+
 Function used to execute a query on the database in order to select the label for dataset creation
 * Parameters:
     * `cursor` (`mysql.connector.cursor.MySQLCursor`): SQL cursor used to send queries to the DB
-    * `data` (`dict`): dataset descriptor from json file
+    * `className` (`str`):
 * Returns:
     * `None`
 
@@ -44,9 +45,10 @@ Function used to execute a query on the database in order to select the label fo
 create.__execute_query_for_image_size(cursor: mysql.connector.cursor.MySQLCursor, imagePath: str)
 ```
 **Private Function**
+
 Function used to execute a query on the database in order to get the image size for dataset creation
 * Parameters:
     * `cursor` (`mysql.connector.cursor.MySQLCursor`): SQL cursor used to send queries to the DB
-    * `data` (`dict`): dataset descriptor from json file
+    * `imagePath` (`str`):
 * Returns:
     * `None`
