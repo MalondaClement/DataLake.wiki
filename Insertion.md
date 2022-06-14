@@ -45,6 +45,6 @@ Function used to add an entry in the label table
     * `path` (`str`): path to the image
     * `class` (`str`): class name for the label
     * `type` (`int`): label type, 0 -> classification, 1 -> detection and 2 -> segmentation
-    * `points` (`str`): points for bbox and segmentation label ("no points" if classification label)
+    * `points` (`str`): points for bbox and segmentation label (`"no points"` if it is a classification label)
 * Returns:
     * `bool`
